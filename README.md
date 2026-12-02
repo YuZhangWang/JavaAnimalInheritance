@@ -30,7 +30,7 @@
 | 原始目录 | `Java/30AnimalInheritance` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaAnimalInheritance`](https://github.com/YuZhangWang/JavaAnimalInheritance) |
-| 配套博客 | [Animal Inheritance](https://yuzhang.wang/project-java-animal-inheritance/) |
+| 配套博客 | [Animal Inheritance](https://yuzhang.wang/258-java-animal-inheritance/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ public class Animal
 
 ## 相关文章
 
-- 博客文章：[Animal Inheritance](https://yuzhang.wang/project-java-animal-inheritance/)
+- 博客文章：[Animal Inheritance](https://yuzhang.wang/258-java-animal-inheritance/)
 - GitHub 仓库：[JavaAnimalInheritance](https://github.com/YuZhangWang/JavaAnimalInheritance)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
